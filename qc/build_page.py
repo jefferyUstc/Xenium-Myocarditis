@@ -108,7 +108,7 @@ a { color: var(--accent); }
 
 /* main */
 main { margin-left: var(--side-w); }
-.wrap { max-width: 980px; padding: 56px 56px 96px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 56px 56px 96px; }
 .hero .kicker { font-size: 12px; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
 h1 { font-size: 34px; line-height: 1.2; font-weight: 680; letter-spacing: -.01em; margin: 0 0 16px; max-width: 760px; }
 .lede { font-size: 17px; color: #475467; max-width: 720px; margin: 0; }
