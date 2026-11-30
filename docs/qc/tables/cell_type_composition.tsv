@@ -1,0 +1,142 @@
+Tissue	Specimen	Group	Cell type	Cells	Percent
+Heart	P1	ICIM	CXCL9/10+ Mac	3920	11.929
+Heart	P1	ICIM	LYVE1+ Mac	1957	5.956
+Heart	P1	ICIM	CD8+ T	738	2.246
+Heart	P1	ICIM	Endo	7829	23.825
+Heart	P1	ICIM	Fib	5524	16.811
+Heart	P1	ICIM	vSMC	946	2.879
+Heart	P1	ICIM	Perivascular stromal	1055	3.211
+Heart	P1	ICIM	CM-like	9207	28.019
+Heart	P1	ICIM	Unknown	1684	5.125
+Heart	P2	ICIM	CXCL9/10+ Mac	373	6.701
+Heart	P2	ICIM	LYVE1+ Mac	501	9.001
+Heart	P2	ICIM	CD8+ T	182	3.27
+Heart	P2	ICIM	Endo	1273	22.871
+Heart	P2	ICIM	Fib	1019	18.308
+Heart	P2	ICIM	vSMC	210	3.773
+Heart	P2	ICIM	Perivascular stromal	148	2.659
+Heart	P2	ICIM	CM-like	1648	29.608
+Heart	P2	ICIM	Unknown	212	3.809
+Heart	P3	ICIM	CXCL9/10+ Mac	4	0.189
+Heart	P3	ICIM	LYVE1+ Mac	142	6.714
+Heart	P3	ICIM	CD8+ T	6	0.284
+Heart	P3	ICIM	Endo	732	34.61
+Heart	P3	ICIM	Fib	287	13.57
+Heart	P3	ICIM	vSMC	37	1.749
+Heart	P3	ICIM	Perivascular stromal	73	3.452
+Heart	P3	ICIM	CM-like	813	38.44
+Heart	P3	ICIM	Unknown	21	0.993
+Heart	P4	ICI-noM	CXCL9/10+ Mac	309	0.844
+Heart	P4	ICI-noM	LYVE1+ Mac	4000	10.925
+Heart	P4	ICI-noM	CD8+ T	92	0.251
+Heart	P4	ICI-noM	Endo	7564	20.66
+Heart	P4	ICI-noM	Fib	7124	19.458
+Heart	P4	ICI-noM	vSMC	1508	4.119
+Heart	P4	ICI-noM	Perivascular stromal	1543	4.214
+Heart	P4	ICI-noM	CM-like	13359	36.488
+Heart	P4	ICI-noM	Unknown	1113	3.04
+Heart	P5	ICI-noM	CXCL9/10+ Mac	27	0.23
+Heart	P5	ICI-noM	LYVE1+ Mac	365	3.111
+Heart	P5	ICI-noM	CD8+ T	36	0.307
+Heart	P5	ICI-noM	Endo	3185	27.146
+Heart	P5	ICI-noM	Fib	2981	25.407
+Heart	P5	ICI-noM	vSMC	395	3.367
+Heart	P5	ICI-noM	Perivascular stromal	439	3.742
+Heart	P5	ICI-noM	CM-like	3824	32.592
+Heart	P5	ICI-noM	Unknown	481	4.1
+Heart	P6	ICI-noM	CXCL9/10+ Mac	33	0.487
+Heart	P6	ICI-noM	LYVE1+ Mac	581	8.566
+Heart	P6	ICI-noM	CD8+ T	30	0.442
+Heart	P6	ICI-noM	Endo	1848	27.245
+Heart	P6	ICI-noM	Fib	1099	16.202
+Heart	P6	ICI-noM	vSMC	158	2.329
+Heart	P6	ICI-noM	Perivascular stromal	227	3.347
+Heart	P6	ICI-noM	CM-like	2538	37.417
+Heart	P6	ICI-noM	Unknown	269	3.966
+Heart	P7	ICI-noM	CXCL9/10+ Mac	1	0.066
+Heart	P7	ICI-noM	LYVE1+ Mac	55	3.645
+Heart	P7	ICI-noM	CD8+ T	1	0.066
+Heart	P7	ICI-noM	Endo	402	26.64
+Heart	P7	ICI-noM	Fib	279	18.489
+Heart	P7	ICI-noM	vSMC	31	2.054
+Heart	P7	ICI-noM	Perivascular stromal	51	3.38
+Heart	P7	ICI-noM	CM-like	604	40.027
+Heart	P7	ICI-noM	Unknown	85	5.633
+Heart	P8	Healthy	CXCL9/10+ Mac	515	5.471
+Heart	P8	Healthy	LYVE1+ Mac	1358	14.425
+Heart	P8	Healthy	CD8+ T	202	2.146
+Heart	P8	Healthy	Endo	1919	20.385
+Heart	P8	Healthy	Fib	1428	15.169
+Heart	P8	Healthy	vSMC	183	1.944
+Heart	P8	Healthy	Perivascular stromal	254	2.698
+Heart	P8	Healthy	CM-like	3227	34.279
+Heart	P8	Healthy	Unknown	328	3.484
+Heart	P9	Healthy	CXCL9/10+ Mac	41	0.132
+Heart	P9	Healthy	LYVE1+ Mac	379	1.216
+Heart	P9	Healthy	CD8+ T	22	0.071
+Heart	P9	Healthy	Endo	9649	30.954
+Heart	P9	Healthy	Fib	6543	20.99
+Heart	P9	Healthy	vSMC	1220	3.914
+Heart	P9	Healthy	Perivascular stromal	1433	4.597
+Heart	P9	Healthy	CM-like	8124	26.062
+Heart	P9	Healthy	Unknown	3761	12.065
+Tumor	P1 pre-ICI	Pre-ICI	Macro	3404	4.79
+Tumor	P1 pre-ICI	Pre-ICI	αβ T	6607	9.297
+Tumor	P1 pre-ICI	Pre-ICI	B	13718	19.302
+Tumor	P1 pre-ICI	Pre-ICI	Plasma B	2934	4.128
+Tumor	P1 pre-ICI	Pre-ICI	Endo	3843	5.407
+Tumor	P1 pre-ICI	Pre-ICI	Activated CAF	2980	4.193
+Tumor	P1 pre-ICI	Pre-ICI	Inflamed stromal	77	0.108
+Tumor	P1 pre-ICI	Pre-ICI	Pericyte/vascular	1584	2.229
+Tumor	P1 pre-ICI	Pre-ICI	SMC	1120	1.576
+Tumor	P1 pre-ICI	Pre-ICI	Tumor enterocyte	9591	13.495
+Tumor	P1 pre-ICI	Pre-ICI	Tumor Epi	12674	17.833
+Tumor	P1 pre-ICI	Pre-ICI	Tumor Prolif	2154	3.031
+Tumor	P1 pre-ICI	Pre-ICI	Tumor invasive	529	0.744
+Tumor	P1 pre-ICI	Pre-ICI	Doublets	706	0.993
+Tumor	P1 pre-ICI	Pre-ICI	Necrotic	9148	12.872
+Tumor	P1 post-ICI	Post-ICI	Macro	3733	9.331
+Tumor	P1 post-ICI	Post-ICI	αβ T	5233	13.081
+Tumor	P1 post-ICI	Post-ICI	B	795	1.987
+Tumor	P1 post-ICI	Post-ICI	Plasma B	2222	5.554
+Tumor	P1 post-ICI	Post-ICI	Endo	920	2.3
+Tumor	P1 post-ICI	Post-ICI	Activated CAF	7223	18.055
+Tumor	P1 post-ICI	Post-ICI	Inflamed stromal	24	0.06
+Tumor	P1 post-ICI	Post-ICI	Pericyte/vascular	1064	2.66
+Tumor	P1 post-ICI	Post-ICI	SMC	117	0.292
+Tumor	P1 post-ICI	Post-ICI	Tumor enterocyte	395	0.987
+Tumor	P1 post-ICI	Post-ICI	Tumor Epi	7335	18.335
+Tumor	P1 post-ICI	Post-ICI	Tumor Prolif	4034	10.084
+Tumor	P1 post-ICI	Post-ICI	Tumor invasive	1514	3.785
+Tumor	P1 post-ICI	Post-ICI	Doublets	4731	11.826
+Tumor	P1 post-ICI	Post-ICI	Necrotic	665	1.662
+Tumor	P2 pre-ICI	Pre-ICI	Macro	13748	7.759
+Tumor	P2 pre-ICI	Pre-ICI	αβ T	4270	2.41
+Tumor	P2 pre-ICI	Pre-ICI	B	2184	1.233
+Tumor	P2 pre-ICI	Pre-ICI	Plasma B	190	0.107
+Tumor	P2 pre-ICI	Pre-ICI	Endo	11571	6.53
+Tumor	P2 pre-ICI	Pre-ICI	Activated CAF	32683	18.445
+Tumor	P2 pre-ICI	Pre-ICI	Inflamed stromal	1276	0.72
+Tumor	P2 pre-ICI	Pre-ICI	Pericyte/vascular	31712	17.897
+Tumor	P2 pre-ICI	Pre-ICI	SMC	6261	3.533
+Tumor	P2 pre-ICI	Pre-ICI	Tumor enterocyte	456	0.257
+Tumor	P2 pre-ICI	Pre-ICI	Tumor Epi	1865	1.053
+Tumor	P2 pre-ICI	Pre-ICI	Tumor Prolif	15121	8.534
+Tumor	P2 pre-ICI	Pre-ICI	Tumor invasive	43204	24.383
+Tumor	P2 pre-ICI	Pre-ICI	Doublets	576	0.325
+Tumor	P2 pre-ICI	Pre-ICI	Necrotic	12074	6.814
+Tumor	P3 pre-ICI	Pre-ICI	Macro	9329	32.816
+Tumor	P3 pre-ICI	Pre-ICI	αβ T	4563	16.051
+Tumor	P3 pre-ICI	Pre-ICI	B	313	1.101
+Tumor	P3 pre-ICI	Pre-ICI	Plasma B	49	0.172
+Tumor	P3 pre-ICI	Pre-ICI	Endo	4243	14.925
+Tumor	P3 pre-ICI	Pre-ICI	Activated CAF	8128	28.592
+Tumor	P3 pre-ICI	Pre-ICI	Inflamed stromal	6	0.021
+Tumor	P3 pre-ICI	Pre-ICI	Pericyte/vascular	246	0.865
+Tumor	P3 pre-ICI	Pre-ICI	SMC	632	2.223
+Tumor	P3 pre-ICI	Pre-ICI	Tumor enterocyte	4	0.014
+Tumor	P3 pre-ICI	Pre-ICI	Tumor Epi	23	0.081
+Tumor	P3 pre-ICI	Pre-ICI	Tumor Prolif	73	0.257
+Tumor	P3 pre-ICI	Pre-ICI	Tumor invasive	34	0.12
+Tumor	P3 pre-ICI	Pre-ICI	Doublets	46	0.162
+Tumor	P3 pre-ICI	Pre-ICI	Necrotic	739	2.6
