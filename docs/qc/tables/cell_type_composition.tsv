@@ -62,24 +62,24 @@ Heart	P7	ICI-noM	vSMC	31	2.054
 Heart	P7	ICI-noM	Perivascular stromal	51	3.38
 Heart	P7	ICI-noM	CM-like	604	40.027
 Heart	P7	ICI-noM	Unknown	85	5.633
-Heart	P8	Healthy	CXCL9/10+ Mac	515	5.471
-Heart	P8	Healthy	LYVE1+ Mac	1358	14.425
-Heart	P8	Healthy	CD8+ T	202	2.146
-Heart	P8	Healthy	Endo	1919	20.385
-Heart	P8	Healthy	Fib	1428	15.169
-Heart	P8	Healthy	vSMC	183	1.944
-Heart	P8	Healthy	Perivascular stromal	254	2.698
-Heart	P8	Healthy	CM-like	3227	34.279
-Heart	P8	Healthy	Unknown	328	3.484
-Heart	P9	Healthy	CXCL9/10+ Mac	41	0.132
-Heart	P9	Healthy	LYVE1+ Mac	379	1.216
-Heart	P9	Healthy	CD8+ T	22	0.071
-Heart	P9	Healthy	Endo	9649	30.954
-Heart	P9	Healthy	Fib	6543	20.99
-Heart	P9	Healthy	vSMC	1220	3.914
-Heart	P9	Healthy	Perivascular stromal	1433	4.597
-Heart	P9	Healthy	CM-like	8124	26.062
-Heart	P9	Healthy	Unknown	3761	12.065
+Heart	P8	Control	CXCL9/10+ Mac	515	5.471
+Heart	P8	Control	LYVE1+ Mac	1358	14.425
+Heart	P8	Control	CD8+ T	202	2.146
+Heart	P8	Control	Endo	1919	20.385
+Heart	P8	Control	Fib	1428	15.169
+Heart	P8	Control	vSMC	183	1.944
+Heart	P8	Control	Perivascular stromal	254	2.698
+Heart	P8	Control	CM-like	3227	34.279
+Heart	P8	Control	Unknown	328	3.484
+Heart	P9	Control	CXCL9/10+ Mac	41	0.132
+Heart	P9	Control	LYVE1+ Mac	379	1.216
+Heart	P9	Control	CD8+ T	22	0.071
+Heart	P9	Control	Endo	9649	30.954
+Heart	P9	Control	Fib	6543	20.99
+Heart	P9	Control	vSMC	1220	3.914
+Heart	P9	Control	Perivascular stromal	1433	4.597
+Heart	P9	Control	CM-like	8124	26.062
+Heart	P9	Control	Unknown	3761	12.065
 Tumor	P1 pre-ICI	Pre-ICI	Macro	3404	4.79
 Tumor	P1 pre-ICI	Pre-ICI	αβ T	6607	9.297
 Tumor	P1 pre-ICI	Pre-ICI	B	13718	19.302

@@ -6,5 +6,5 @@ P4	ICI-noM	M	60–69	Merkel cell carcinoma	Pembrolizumab	—	1
 P5	ICI-noM	M	70–79	Squamous cell carcinoma	Nivolumab	—	9
 P6	ICI-noM	M	70–79	Solitary fibrous tumor	Ipilimumab + nivolumab	—	5
 P7	ICI-noM	M	60–69	Urothelial carcinoma	Pembrolizumab	—	1
-P8	Healthy	M	20–29	Sarcoma	None	—	—
-P9	Healthy	M	20–29	Adenocarcinoma	None	—	—
+P8	Control	M	20–29	Sarcoma	None	—	—
+P9	Control	M	20–29	Adenocarcinoma	None	—	—

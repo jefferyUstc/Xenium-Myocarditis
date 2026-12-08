@@ -10,7 +10,7 @@ import csv
 import html
 import os
 
-GROUP_COLOR = {"ICIM": "#D7191C", "ICI-noM": "#FFAB4C", "Healthy": "#2C7BB6",
+GROUP_COLOR = {"ICIM": "#D7191C", "ICI-noM": "#FFAB4C", "Control": "#2C7BB6",
                "Pre-ICI": "#2C7BB6", "Post-ICI": "#D7191C"}
 
 # (id, nav label, heading, text, [(figure file, width class)], caption)
@@ -293,13 +293,14 @@ def main():
 <div class="hero" id="overview">
   <h1>Single-cell spatial transcriptomics of human hearts and matched tumors in ICI-associated myocarditis</h1>
   <p class="lede">Heart specimens from patients with immune checkpoint inhibitor (ICI)-associated myocarditis
-  (ICIM), ICI-treated patients without myocarditis (ICI-noM) and healthy controls, together with tumor specimens
+  (ICIM), ICI-treated patients without myocarditis (ICI-noM) and non-ICI cancer controls without myocarditis
+  (Control), together with tumor specimens
   from the ICIM patients, were profiled with a custom 427-gene Xenium panel. This site describes the cohort, the
   gene panel, data quality and cell type annotation for every specimen.</p>
   <div class="groups">
     <span>{dot('ICIM')}ICIM, ICI-associated myocarditis</span>
     <span>{dot('ICI-noM')}ICI-noM, ICI-treated without myocarditis</span>
-    <span>{dot('Healthy')}Healthy controls</span>
+    <span>{dot('Control')}Control, non-ICI cancer patients without myocarditis</span>
   </div>
 </div>
 

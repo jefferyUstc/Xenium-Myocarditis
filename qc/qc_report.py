@@ -58,19 +58,19 @@ SPECIMENS = [  # sample id in the data, specimen label, tissue, group
     ("9_heart_post_ICI_no_myo", "P5", "Heart", "ICI-noM"),
     ("10_heart_post_ICI_no_myo", "P6", "Heart", "ICI-noM"),
     ("11_heart_post_ICI_no_myo", "P7", "Heart", "ICI-noM"),
-    ("12_normal_heart", "P8", "Heart", "Healthy"),
-    ("13_normal_heart", "P9", "Heart", "Healthy"),
+    ("12_normal_heart", "P8", "Heart", "Control"),
+    ("13_normal_heart", "P9", "Heart", "Control"),
     ("1_tumor_pre_ICI", "P1 pre-ICI", "Tumor", "Pre-ICI"),
     ("1_tumor_post_ICI", "P1 post-ICI", "Tumor", "Post-ICI"),
     ("2_tumor_pre_ICI", "P2 pre-ICI", "Tumor", "Pre-ICI"),
     ("3_tumor_pre_ICI", "P3 pre-ICI", "Tumor", "Pre-ICI"),
 ]
-GROUP_COLOR = {"Healthy": "#2C7BB6", "ICI-noM": "#FFAB4C", "ICIM": "#D7191C",
+GROUP_COLOR = {"Control": "#2C7BB6", "ICI-noM": "#FFAB4C", "ICIM": "#D7191C",
                "Pre-ICI": "#2C7BB6", "Post-ICI": "#D7191C"}
 HEART_CT = {  # name in the data -> (display name, color)
     "CXCL9+ Macro": ("CXCL9/10" + PLUS + " Mac", "#1f77b4"),
     "LYVE1+ Macro": ("LYVE1" + PLUS + " Mac", "#ff7f0e"),
-    "CD8 T": ("CD8" + PLUS + " T", "#98df8a"),
+    "CD8 T": ("CD8" + PLUS + " T", "#E31A1C"),
     "Endo": ("Endo", "#ff9896"),
     "Fib": ("Fib", "#8c564b"),
     "vSMC": ("vSMC", "#e377c2"),
@@ -181,7 +181,7 @@ def fig_distributions(obs, out_dir):
     for ax in axes[0]:
         ax.text(4, 1.02, "Heart", transform=ax.get_xaxis_transform(), ha="center", va="bottom", fontsize=8)
         ax.text(11.5, 1.02, "Tumor", transform=ax.get_xaxis_transform(), ha="center", va="bottom", fontsize=8)
-    handles = [Patch(facecolor=GROUP_COLOR[g], edgecolor="black", lw=0.4, label=g) for g in ["ICIM", "ICI-noM", "Healthy"]]
+    handles = [Patch(facecolor=GROUP_COLOR[g], edgecolor="black", lw=0.4, label=g) for g in ["ICIM", "ICI-noM", "Control"]]
     handles += [Patch(facecolor=GROUP_COLOR["Pre-ICI"], edgecolor="black", lw=0.4, label="Tumor, pre-ICI"),
                 Patch(facecolor=GROUP_COLOR["Post-ICI"], edgecolor="black", lw=0.4, label="Tumor, post-ICI"),
                 Line2D([0], [0], color="black", lw=1.0, label="Median")]
@@ -249,7 +249,7 @@ def fig_umap(obs, tissue, out_dir):
     ct_map = HEART_CT if tissue == "Heart" else TUMOR_CT
     specs = [s for s in SPECIMENS if s[2] == tissue]
     spec_pal = dict(zip([s[1] for s in specs], sns.color_palette("tab10", len(specs)).as_hex()))
-    groups = ["ICIM", "ICI-noM", "Healthy"] if tissue == "Heart" else ["Pre-ICI", "Post-ICI"]
+    groups = ["ICIM", "ICI-noM", "Control"] if tissue == "Heart" else ["Pre-ICI", "Post-ICI"]
     layers = [("Cell type", o["ct"].map({k: v[1] for k, v in ct_map.items()}), [(n, c) for n, c in ct_map.values()]),
               ("Specimen", o["specimen"].map(spec_pal), list(spec_pal.items())),
               ("Group" if tissue == "Heart" else "Time point", o["group"].map(GROUP_COLOR), [(g, GROUP_COLOR[g]) for g in groups])]
